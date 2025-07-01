@@ -1,0 +1,3 @@
+import xgboost as xgb
+print("XGBoost version:", xgb.__version__)
+print("Booster has save_model format='json':", 'format' in xgb.Booster.save_model.__code__.co_varnames)

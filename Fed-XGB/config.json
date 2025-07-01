@@ -1,0 +1,19 @@
+{
+    "num_clients": 3,
+    "num_rounds": 3,
+    "batch_size": 8000,
+    "target_column": "sum_avg_cpu",
+    "storage_paths": {
+        "client_uploads": "/Users/shankhagupta/Desktop/Fed-xgb/server/storage/client_uploads",
+        "global_models": "/Users/shankhagupta/Desktop/Fed-xgb/server/storage/global_models"
+   },
+    "data_map": {
+        "client1": "sample_extracted_7_sorted.csv",
+        "client2": "sample_extracted_4_sorted.csv",
+        "client3": "sample_extracted_9_sorted.csv"
+   },
+    "time_intervals": {
+        "model_wait_timeout": 300,
+        "check_interval": 5
+    }
+}
